@@ -1,0 +1,10 @@
+From:    it-ops@rei.com
+To:      ciso@rei.com
+Date:    Tue, 27 Oct 2026 02:05 -0600
+Subject: [automated] rei1 nightly backup completed
+
+Job:        finance-nightly
+Source:     /srv/finance
+Target:     /srv/backups/
+Format:     tar.gz (compression only, no encryption)
+Status:     SUCCESS

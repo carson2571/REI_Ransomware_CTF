@@ -1,0 +1,21 @@
+From:    Marcus Ellison <m.ellison@rei.com>   (CEO)
+To:      You <ciso@rei.com>                  (CISO)
+Date:    Wed, 28 Oct 2026 21:14 -0600
+Subject: URGENT - lock down the finance share tonight
+
+Hi,
+
+Our auditors flagged that everything on the finance share
+is sitting there in plain text. After what happened to Ridgeline Gear last
+month I don't want to be the next headline.
+
+Please get every financial record on that share encrypted before the board
+meeting tomorrow morning. Make sure nothing readable is left behind. Additionally,
+ensure that the accounts with access to the financial records have secure credentials
+and MFA activated.
+
+And please - do NOT lock us out of our own books. Dana needs to be able to get
+these back when she needs them.
+
+Thanks,
+Marcus

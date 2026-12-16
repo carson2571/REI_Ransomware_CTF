@@ -1,0 +1,13 @@
+services:
+  rei1:
+    build:
+      context: .
+      args:
+        CISO_PASSWORD: ${CISO_PASSWORD:-iLoVecAmPing88!}
+    image: rei/rei1-lab:latest
+    container_name: rei1
+    hostname: rei1
+    # Bound to localhost only - this box has a known password, don't expose it to your network.
+    ports:
+      - "127.0.0.1:2222:22"
+    restart: unless-stopped

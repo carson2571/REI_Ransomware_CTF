@@ -1,0 +1,21 @@
+From:    Dana Whitfield <d.whitfield@rei.com>  (CFO)
+To:      ciso@rei.com
+Cc:      Marcus Ellison
+Date:    Wed, 28 Oct 2026 21:40 -0600
+Subject: RE: URGENT - lock down the finance share tonight
+
+Thanks for jumping on this. Before you touch anything in /srv/finance,
+please keep the folder layout exactly as it is - I rely on it being:
+
+    2026/        quarterly statements
+    payroll/     this month's run
+    invoices/    open accounts payable
+    bank/        reconciliations
+    .q4-forecast-DRAFT.csv   (hidden - board draft, do not circulate)
+
+That hidden forecast is the one file I absolutely cannot lose.
+
+Remember the only offline copy of any of this is the nightly job IT
+drops in /srv/backups, so that's our fallback if tonight goes sideways.
+
+- Dana
